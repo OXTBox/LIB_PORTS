@@ -12,4 +12,5 @@
 8771	game-browser-ai	The Game Browser of the itch.io downloads (off until the user turns it on; the number can be changed)	LIB_DEV/livecode/game_browser.livecodescript (GB.PortSwitch)	C:/LIB_MCP/devtoken_8771.txt	the user's own AI (LIB_DEV/livecode/FOR_AI.md)	8810 and up: LIB_PUBLIC/itch/sweep.py, tests only
 8772	game-ai	The game started from that browser: always its port + 1	LIB_PUBLIC/itch/launcher.livecodescript (Kit.Port)	C:/LIB_MCP/devtoken_8772.txt	the same	one game at a time has it
 8773	energy-editor-ai	The Energy Editor (Help > AI port; off until the user turns it on)	LIB_EMITTERS/energy_editor.livecodescript (Ed.PortSwitch)	C:/LIB_MCP/devtoken_8773.txt	the user's own AI (Help > Copy how to connect)	opened from the Game Browser with its AI port on, it listens on that browser's port + 1 instead
-# 8774-8799: free, for our next servers. Take the lowest free one and add its row here first.
+8774	bit-editor-ai	BitEditor (Help > AI port; off until the user turns it on)	LIB_BIT/editor/livecode/editor_stack.livecodescript (Ed.PortSwitch)	C:/LIB_MCP/devtoken_8774.txt	the user's own AI (Help > Copy how to connect)	-
+# 8775-8799: free, for our next servers. Take the lowest free one and add its row here first.
